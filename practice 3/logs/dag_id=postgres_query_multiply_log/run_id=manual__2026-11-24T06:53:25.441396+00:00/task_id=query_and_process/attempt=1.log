@@ -1,0 +1,65 @@
+[2026-11-24T06:53:26.296+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-11-24T06:53:26.410+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: postgres_query_multiply_log.query_and_process manual__2026-11-24T06:53:25.441396+00:00 [queued]>
+[2026-11-24T06:53:26.433+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: postgres_query_multiply_log.query_and_process manual__2026-11-24T06:53:25.441396+00:00 [queued]>
+[2026-11-24T06:53:26.434+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 1
+[2026-11-24T06:53:26.465+0000] {taskinstance.py:2330} INFO - Executing <Task(_PythonDecoratedOperator): query_and_process> on 2026-11-24 06:53:25.441396+00:00
+[2026-11-24T06:53:26.490+0000] {standard_task_runner.py:90} INFO - Running: ['airflow', 'tasks', 'run', 'postgres_query_multiply_log', 'query_and_process', 'manual__2026-11-24T06:53:25.441396+00:00', '--job-id', '3', '--raw', '--subdir', 'DAGS_FOLDER/dag.py', '--cfg-path', '/tmp/tmpaup95i_7']
+[2026-11-24T06:53:26.495+0000] {standard_task_runner.py:91} INFO - Job 3: Subtask query_and_process
+[2026-11-24T06:53:26.500+0000] {logging_mixin.py:188} WARNING - /home/airflow/.local/lib/python3.12/site-packages/airflow/task/task_runner/standard_task_runner.py:62 DeprecationWarning: This process (pid=294) is multi-threaded, use of fork() may lead to deadlocks in the child.
+[2026-11-24T06:53:26.501+0000] {standard_task_runner.py:64} INFO - Started process 295 to run task
+[2026-11-24T06:53:26.624+0000] {task_command.py:426} INFO - Running <TaskInstance: postgres_query_multiply_log.query_and_process manual__2026-11-24T06:53:25.441396+00:00 [running]> on host 9e5b7360e995
+[2026-11-24T06:53:26.875+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='airflow' AIRFLOW_CTX_DAG_ID='postgres_query_multiply_log' AIRFLOW_CTX_TASK_ID='query_and_process' AIRFLOW_CTX_EXECUTION_DATE='2026-11-24T06:53:25.441396+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-11-24T06:53:25.441396+00:00'
+[2026-11-24T06:53:26.878+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-11-24T06:53:26.904+0000] {base.py:84} INFO - Using connection ID 'postgres_conn' for task execution.
+[2026-11-24T06:53:26.920+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-11-24T06:53:26.921+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/decorators/base.py", line 265, in execute
+    return_value = super().execute(context)
+                   ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/dag.py", line 18, in query_and_process
+    result = hook.get_first("SELECT AVG(age) FROM students;")
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 318, in get_first
+    return self.run(sql=sql, parameters=parameters, handler=fetch_one_handler)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 438, in run
+    with self._create_autocommit_connection(autocommit) as conn:
+  File "/usr/local/lib/python3.12/contextlib.py", line 137, in __enter__
+    return next(self.gen)
+           ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/common/sql/hooks/sql.py", line 560, in _create_autocommit_connection
+    with closing(self.get_conn()) as conn:
+                 ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/airflow/providers/postgres/hooks/postgres.py", line 175, in get_conn
+    self.conn = psycopg2.connect(**conn_args)
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.12/site-packages/psycopg2/__init__.py", line 122, in connect
+    conn = _connect(dsn, connection_factory=connection_factory, **kwasync)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+psycopg2.OperationalError: connection to server at "postgres" (172.23.0.2), port 5432 failed: FATAL:  password authentication failed for user "admin"
+
+[2026-11-24T06:53:26.953+0000] {taskinstance.py:1206} INFO - Marking task as FAILED. dag_id=postgres_query_multiply_log, task_id=query_and_process, run_id=manual__2026-11-24T06:53:25.441396+00:00, execution_date=20261124T065325, start_date=20261124T065326, end_date=20261124T065326
+[2026-11-24T06:53:26.978+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 3 for task query_and_process (connection to server at "postgres" (172.23.0.2), port 5432 failed: FATAL:  password authentication failed for user "admin"
+; 295)
+[2026-11-24T06:53:27.038+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-11-24T06:53:27.082+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-11-24T06:53:27.087+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

@@ -1,0 +1,882 @@
+26/12/06 08:22:29 INFO SparkContext: Running Spark version 3.5.1
+26/12/06 08:22:29 INFO SparkContext: OS info Linux, 7.0.0-38-generic, amd64
+26/12/06 08:22:29 INFO SparkContext: Java version 11.0.22
+26/12/06 08:22:29 WARN NativeCodeLoader: Unable to load native-hadoop library for your platform... using builtin-java classes where applicable
+26/12/06 08:22:29 INFO ResourceUtils: ==============================================================
+26/12/06 08:22:29 INFO ResourceUtils: No custom resources configured for spark.driver.
+26/12/06 08:22:29 INFO ResourceUtils: ==============================================================
+26/12/06 08:22:29 INFO SparkContext: Submitted application: SamsungReviewsAnalysis
+26/12/06 08:22:29 INFO ResourceProfile: Default ResourceProfile created, executor resources: Map(memory -> name: memory, amount: 1024, script: , vendor: , offHeap -> name: offHeap, amount: 0, script: , vendor: ), task resources: Map(cpus -> name: cpus, amount: 1.0)
+26/12/06 08:22:29 INFO ResourceProfile: Limiting resource is cpu
+26/12/06 08:22:29 INFO ResourceProfileManager: Added ResourceProfile id: 0
+26/12/06 08:22:29 INFO SecurityManager: Changing view acls to: spark
+26/12/06 08:22:29 INFO SecurityManager: Changing modify acls to: spark
+26/12/06 08:22:29 INFO SecurityManager: Changing view acls groups to: 
+26/12/06 08:22:29 INFO SecurityManager: Changing modify acls groups to: 
+26/12/06 08:22:29 INFO SecurityManager: SecurityManager: authentication disabled; ui acls disabled; users with view permissions: spark; groups with view permissions: EMPTY; users with modify permissions: spark; groups with modify permissions: EMPTY
+26/12/06 08:22:29 INFO Utils: Successfully started service 'sparkDriver' on port 43295.
+26/12/06 08:22:29 INFO SparkEnv: Registering MapOutputTracker
+26/12/06 08:22:29 INFO SparkEnv: Registering BlockManagerMaster
+26/12/06 08:22:30 INFO BlockManagerMasterEndpoint: Using org.apache.spark.storage.DefaultTopologyMapper for getting topology information
+26/12/06 08:22:30 INFO BlockManagerMasterEndpoint: BlockManagerMasterEndpoint up
+26/12/06 08:22:30 INFO SparkEnv: Registering BlockManagerMasterHeartbeat
+26/12/06 08:22:30 INFO DiskBlockManager: Created local directory at /tmp/blockmgr-1b201e40-fa36-49d8-840d-ba7b2ed6bafd
+26/12/06 08:22:30 INFO MemoryStore: MemoryStore started with capacity 434.4 MiB
+26/12/06 08:22:30 INFO SparkEnv: Registering OutputCommitCoordinator
+26/12/06 08:22:30 INFO JettyUtils: Start Jetty 0.0.0.0:4040 for SparkUI
+26/12/06 08:22:30 INFO Utils: Successfully started service 'SparkUI' on port 4040.
+26/12/06 08:22:30 INFO StandaloneAppClient$ClientEndpoint: Connecting to master spark://master:7077...
+26/12/06 08:22:30 INFO TransportClientFactory: Successfully created connection to master/172.23.0.2:7077 after 25 ms (0 ms spent in bootstraps)
+26/12/06 08:22:30 INFO StandaloneSchedulerBackend: Connected to Spark cluster with app ID app-20261206082230-0001
+26/12/06 08:22:30 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261206082230-0001/0 on worker-20261206081151-172.23.0.5-33347 (172.23.0.5:33347) with 8 core(s)
+26/12/06 08:22:30 INFO StandaloneSchedulerBackend: Granted executor ID app-20261206082230-0001/0 on hostPort 172.23.0.5:33347 with 8 core(s), 1024.0 MiB RAM
+26/12/06 08:22:30 INFO StandaloneAppClient$ClientEndpoint: Executor added: app-20261206082230-0001/1 on worker-20261206081151-172.23.0.4-39789 (172.23.0.4:39789) with 8 core(s)
+26/12/06 08:22:30 INFO StandaloneSchedulerBackend: Granted executor ID app-20261206082230-0001/1 on hostPort 172.23.0.4:39789 with 8 core(s), 1024.0 MiB RAM
+26/12/06 08:22:30 INFO Utils: Successfully started service 'org.apache.spark.network.netty.NettyBlockTransferService' on port 43413.
+26/12/06 08:22:30 INFO NettyBlockTransferService: Server created on master:43413
+26/12/06 08:22:30 INFO BlockManager: Using org.apache.spark.storage.RandomBlockReplicationPolicy for block replication policy
+26/12/06 08:22:30 INFO BlockManagerMaster: Registering BlockManager BlockManagerId(driver, master, 43413, None)
+26/12/06 08:22:30 INFO BlockManagerMasterEndpoint: Registering block manager master:43413 with 434.4 MiB RAM, BlockManagerId(driver, master, 43413, None)
+26/12/06 08:22:30 INFO BlockManagerMaster: Registered BlockManager BlockManagerId(driver, master, 43413, None)
+26/12/06 08:22:30 INFO BlockManager: Initialized BlockManager: BlockManagerId(driver, master, 43413, None)
+26/12/06 08:22:30 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261206082230-0001/0 is now RUNNING
+26/12/06 08:22:30 INFO StandaloneAppClient$ClientEndpoint: Executor updated: app-20261206082230-0001/1 is now RUNNING
+26/12/06 08:22:31 INFO StandaloneSchedulerBackend: SchedulerBackend is ready for scheduling beginning after reached minRegisteredResourcesRatio: 0.0
+26/12/06 08:22:31 INFO SharedState: Setting hive.metastore.warehouse.dir ('null') to the value of spark.sql.warehouse.dir.
+26/12/06 08:22:31 INFO SharedState: Warehouse path is 'file:/opt/spark/work-dir/spark-warehouse'.
+26/12/06 08:22:33 INFO InMemoryFileIndex: It took 74 ms to list leaf files for 1 paths.
+26/12/06 08:22:33 INFO InMemoryFileIndex: It took 4 ms to list leaf files for 1 paths.
+26/12/06 08:22:35 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.23.0.4:48718) with ID 1,  ResourceProfileId 0
+26/12/06 08:22:35 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Registered executor NettyRpcEndpointRef(spark-client://Executor) (172.23.0.5:52276) with ID 0,  ResourceProfileId 0
+26/12/06 08:22:35 INFO BlockManagerMasterEndpoint: Registering block manager 172.23.0.4:39715 with 434.4 MiB RAM, BlockManagerId(1, 172.23.0.4, 39715, None)
+26/12/06 08:22:35 INFO BlockManagerMasterEndpoint: Registering block manager 172.23.0.5:44171 with 434.4 MiB RAM, BlockManagerId(0, 172.23.0.5, 44171, None)
+26/12/06 08:22:37 INFO FileSourceStrategy: Pushed Filters: 
+26/12/06 08:22:37 INFO FileSourceStrategy: Post-Scan Filters: (length(trim(value#0, None)) > 0)
+26/12/06 08:22:37 INFO CodeGenerator: Code generated in 267.949119 ms
+26/12/06 08:22:37 INFO MemoryStore: Block broadcast_0 stored as values in memory (estimated size 199.6 KiB, free 434.2 MiB)
+26/12/06 08:22:37 INFO MemoryStore: Block broadcast_0_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 434.2 MiB)
+26/12/06 08:22:37 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on master:43413 (size: 34.3 KiB, free: 434.4 MiB)
+26/12/06 08:22:37 INFO SparkContext: Created broadcast 0 from csv at <unknown>:0
+26/12/06 08:22:38 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:38 INFO SparkContext: Starting job: csv at <unknown>:0
+26/12/06 08:22:38 INFO DAGScheduler: Got job 0 (csv at <unknown>:0) with 1 output partitions
+26/12/06 08:22:38 INFO DAGScheduler: Final stage: ResultStage 0 (csv at <unknown>:0)
+26/12/06 08:22:38 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:38 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:38 INFO DAGScheduler: Submitting ResultStage 0 (MapPartitionsRDD[3] at csv at <unknown>:0), which has no missing parents
+26/12/06 08:22:38 INFO MemoryStore: Block broadcast_1 stored as values in memory (estimated size 13.5 KiB, free 434.2 MiB)
+26/12/06 08:22:38 INFO MemoryStore: Block broadcast_1_piece0 stored as bytes in memory (estimated size 6.4 KiB, free 434.2 MiB)
+26/12/06 08:22:38 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on master:43413 (size: 6.4 KiB, free: 434.4 MiB)
+26/12/06 08:22:38 INFO SparkContext: Created broadcast 1 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:38 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 0 (MapPartitionsRDD[3] at csv at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:38 INFO TaskSchedulerImpl: Adding task set 0.0 with 1 tasks resource profile 0
+26/12/06 08:22:38 INFO TaskSetManager: Starting task 0.0 in stage 0.0 (TID 0) (172.23.0.5, executor 0, partition 0, PROCESS_LOCAL, 8237 bytes) 
+26/12/06 08:22:38 INFO BlockManagerInfo: Added broadcast_1_piece0 in memory on 172.23.0.5:44171 (size: 6.4 KiB, free: 434.4 MiB)
+26/12/06 08:22:39 INFO BlockManagerInfo: Added broadcast_0_piece0 in memory on 172.23.0.5:44171 (size: 34.3 KiB, free: 434.4 MiB)
+26/12/06 08:22:39 INFO TaskSetManager: Finished task 0.0 in stage 0.0 (TID 0) in 1286 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:39 INFO TaskSchedulerImpl: Removed TaskSet 0.0, whose tasks have all completed, from pool 
+26/12/06 08:22:39 INFO DAGScheduler: ResultStage 0 (csv at <unknown>:0) finished in 1.434 s
+26/12/06 08:22:39 INFO DAGScheduler: Job 0 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:39 INFO TaskSchedulerImpl: Killing all running tasks in stage 0: Stage finished
+26/12/06 08:22:39 INFO DAGScheduler: Job 0 finished: csv at <unknown>:0, took 1.495779 s
+26/12/06 08:22:39 INFO CodeGenerator: Code generated in 14.127912 ms
+26/12/06 08:22:39 INFO FileSourceStrategy: Pushed Filters: 
+26/12/06 08:22:39 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/06 08:22:39 INFO MemoryStore: Block broadcast_2 stored as values in memory (estimated size 199.6 KiB, free 434.0 MiB)
+26/12/06 08:22:39 INFO MemoryStore: Block broadcast_2_piece0 stored as bytes in memory (estimated size 34.3 KiB, free 433.9 MiB)
+26/12/06 08:22:39 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on master:43413 (size: 34.3 KiB, free: 434.3 MiB)
+26/12/06 08:22:39 INFO SparkContext: Created broadcast 2 from csv at <unknown>:0
+26/12/06 08:22:39 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:39 INFO SparkContext: Starting job: csv at <unknown>:0
+26/12/06 08:22:39 INFO DAGScheduler: Got job 1 (csv at <unknown>:0) with 1 output partitions
+26/12/06 08:22:39 INFO DAGScheduler: Final stage: ResultStage 1 (csv at <unknown>:0)
+26/12/06 08:22:39 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:39 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:39 INFO DAGScheduler: Submitting ResultStage 1 (MapPartitionsRDD[9] at csv at <unknown>:0), which has no missing parents
+26/12/06 08:22:39 INFO MemoryStore: Block broadcast_3 stored as values in memory (estimated size 27.6 KiB, free 433.9 MiB)
+26/12/06 08:22:39 INFO MemoryStore: Block broadcast_3_piece0 stored as bytes in memory (estimated size 12.7 KiB, free 433.9 MiB)
+26/12/06 08:22:39 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on master:43413 (size: 12.7 KiB, free: 434.3 MiB)
+26/12/06 08:22:39 INFO SparkContext: Created broadcast 3 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:39 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 1 (MapPartitionsRDD[9] at csv at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:39 INFO TaskSchedulerImpl: Adding task set 1.0 with 1 tasks resource profile 0
+26/12/06 08:22:39 INFO TaskSetManager: Starting task 0.0 in stage 1.0 (TID 1) (172.23.0.5, executor 0, partition 0, PROCESS_LOCAL, 8237 bytes) 
+26/12/06 08:22:39 INFO BlockManagerInfo: Added broadcast_3_piece0 in memory on 172.23.0.5:44171 (size: 12.7 KiB, free: 434.3 MiB)
+26/12/06 08:22:41 INFO BlockManagerInfo: Added broadcast_2_piece0 in memory on 172.23.0.5:44171 (size: 34.3 KiB, free: 434.3 MiB)
+26/12/06 08:22:41 INFO TaskSetManager: Finished task 0.0 in stage 1.0 (TID 1) in 1301 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:41 INFO TaskSchedulerImpl: Removed TaskSet 1.0, whose tasks have all completed, from pool 
+26/12/06 08:22:41 INFO DAGScheduler: ResultStage 1 (csv at <unknown>:0) finished in 1.335 s
+26/12/06 08:22:41 INFO DAGScheduler: Job 1 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:41 INFO TaskSchedulerImpl: Killing all running tasks in stage 1: Stage finished
+26/12/06 08:22:41 INFO DAGScheduler: Job 1 finished: csv at <unknown>:0, took 1.343820 s
+=== Исходная схема ===
+root
+ |-- Review ID: string (nullable = true)
+ |-- Product Name: string (nullable = true)
+ |-- Review Text: string (nullable = true)
+ |-- Rating: integer (nullable = true)
+ |-- Review Date: date (nullable = true)
+ |-- Customer Name: string (nullable = true)
+
+=== Первые 5 строк ===
+26/12/06 08:22:41 INFO FileSourceStrategy: Pushed Filters: 
+26/12/06 08:22:41 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/06 08:22:41 INFO CodeGenerator: Code generated in 25.853325 ms
+26/12/06 08:22:41 INFO MemoryStore: Block broadcast_4 stored as values in memory (estimated size 199.5 KiB, free 433.7 MiB)
+26/12/06 08:22:41 INFO MemoryStore: Block broadcast_4_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.7 MiB)
+26/12/06 08:22:41 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:41 INFO SparkContext: Created broadcast 4 from showString at <unknown>:0
+26/12/06 08:22:41 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:41 INFO SparkContext: Starting job: showString at <unknown>:0
+26/12/06 08:22:41 INFO DAGScheduler: Got job 2 (showString at <unknown>:0) with 1 output partitions
+26/12/06 08:22:41 INFO DAGScheduler: Final stage: ResultStage 2 (showString at <unknown>:0)
+26/12/06 08:22:41 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:41 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:41 INFO DAGScheduler: Submitting ResultStage 2 (MapPartitionsRDD[13] at showString at <unknown>:0), which has no missing parents
+26/12/06 08:22:41 INFO MemoryStore: Block broadcast_5 stored as values in memory (estimated size 17.8 KiB, free 433.6 MiB)
+26/12/06 08:22:41 INFO MemoryStore: Block broadcast_5_piece0 stored as bytes in memory (estimated size 8.2 KiB, free 433.6 MiB)
+26/12/06 08:22:41 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on master:43413 (size: 8.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:41 INFO SparkContext: Created broadcast 5 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:41 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 2 (MapPartitionsRDD[13] at showString at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:41 INFO TaskSchedulerImpl: Adding task set 2.0 with 1 tasks resource profile 0
+26/12/06 08:22:41 INFO TaskSetManager: Starting task 0.0 in stage 2.0 (TID 2) (172.23.0.4, executor 1, partition 0, PROCESS_LOCAL, 8237 bytes) 
+26/12/06 08:22:41 INFO BlockManagerInfo: Added broadcast_5_piece0 in memory on 172.23.0.4:39715 (size: 8.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:42 INFO BlockManagerInfo: Added broadcast_4_piece0 in memory on 172.23.0.4:39715 (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO TaskSetManager: Finished task 0.0 in stage 2.0 (TID 2) in 1613 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:43 INFO TaskSchedulerImpl: Removed TaskSet 2.0, whose tasks have all completed, from pool 
+26/12/06 08:22:43 INFO DAGScheduler: ResultStage 2 (showString at <unknown>:0) finished in 1.633 s
+26/12/06 08:22:43 INFO DAGScheduler: Job 2 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:43 INFO TaskSchedulerImpl: Killing all running tasks in stage 2: Stage finished
+26/12/06 08:22:43 INFO DAGScheduler: Job 2 finished: showString at <unknown>:0, took 1.641272 s
+26/12/06 08:22:43 INFO CodeGenerator: Code generated in 18.786256 ms
++---------+-----------------------+--------------------------------------+------+-----------+-------------+
+|Review ID|Product Name           |Review Text                           |Rating|Review Date|Customer Name|
++---------+-----------------------+--------------------------------------+------+-----------+-------------+
+|R0001    |Samsung Galaxy Watch6  |Love the camera quality!              |1     |2024-09-16 |Jessica P.   |
+|R0002    |Samsung QLED TV        |Highly recommend to others!           |4     |2023-01-29 |Bradley B.   |
+|R0003    |Samsung Air Conditioner|Love the camera quality!              |1     |2023-11-29 |Suzanne M.   |
+|R0004    |Samsung QLED TV        |Battery life could be better.         |2     |2023-10-25 |Jeffery A.   |
+|R0005    |Samsung Galaxy S22     |Heats up sometimes during heavy usage.|3     |2023-11-14 |Lance M.     |
++---------+-----------------------+--------------------------------------+------+-----------+-------------+
+only showing top 5 rows
+
+26/12/06 08:22:43 INFO FileSourceStrategy: Pushed Filters: 
+26/12/06 08:22:43 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/06 08:22:43 INFO CodeGenerator: Code generated in 18.603146 ms
+26/12/06 08:22:43 INFO MemoryStore: Block broadcast_6 stored as values in memory (estimated size 199.5 KiB, free 433.4 MiB)
+26/12/06 08:22:43 INFO MemoryStore: Block broadcast_6_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.4 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:43 INFO SparkContext: Created broadcast 6 from count at <unknown>:0
+26/12/06 08:22:43 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_0_piece0 on master:43413 in memory (size: 34.3 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_0_piece0 on 172.23.0.5:44171 in memory (size: 34.3 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_2_piece0 on master:43413 in memory (size: 34.3 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_2_piece0 on 172.23.0.5:44171 in memory (size: 34.3 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO DAGScheduler: Registering RDD 17 (count at <unknown>:0) as input to shuffle 0
+26/12/06 08:22:43 INFO DAGScheduler: Got map stage job 3 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:43 INFO DAGScheduler: Final stage: ShuffleMapStage 3 (count at <unknown>:0)
+26/12/06 08:22:43 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_1_piece0 on master:43413 in memory (size: 6.4 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_1_piece0 on 172.23.0.5:44171 in memory (size: 6.4 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO DAGScheduler: Submitting ShuffleMapStage 3 (MapPartitionsRDD[17] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_3_piece0 on master:43413 in memory (size: 12.7 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_3_piece0 on 172.23.0.5:44171 in memory (size: 12.7 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO MemoryStore: Block broadcast_7 stored as values in memory (estimated size 17.9 KiB, free 433.9 MiB)
+26/12/06 08:22:43 INFO MemoryStore: Block broadcast_7_piece0 stored as bytes in memory (estimated size 8.9 KiB, free 433.9 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on master:43413 (size: 8.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO SparkContext: Created broadcast 7 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:43 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 3 (MapPartitionsRDD[17] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:43 INFO TaskSchedulerImpl: Adding task set 3.0 with 1 tasks resource profile 0
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_5_piece0 on master:43413 in memory (size: 8.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:43 INFO TaskSetManager: Starting task 0.0 in stage 3.0 (TID 3) (172.23.0.4, executor 1, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_5_piece0 on 172.23.0.4:39715 in memory (size: 8.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_4_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Added broadcast_7_piece0 in memory on 172.23.0.4:39715 (size: 8.9 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Removed broadcast_4_piece0 on 172.23.0.4:39715 in memory (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO BlockManagerInfo: Added broadcast_6_piece0 in memory on 172.23.0.4:39715 (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:43 INFO TaskSetManager: Finished task 0.0 in stage 3.0 (TID 3) in 379 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:43 INFO TaskSchedulerImpl: Removed TaskSet 3.0, whose tasks have all completed, from pool 
+26/12/06 08:22:43 INFO DAGScheduler: ShuffleMapStage 3 (count at <unknown>:0) finished in 0.421 s
+26/12/06 08:22:43 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:43 INFO DAGScheduler: running: Set()
+26/12/06 08:22:43 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:43 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:43 INFO CodeGenerator: Code generated in 14.508998 ms
+26/12/06 08:22:44 INFO SparkContext: Starting job: count at <unknown>:0
+26/12/06 08:22:44 INFO DAGScheduler: Got job 4 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:44 INFO DAGScheduler: Final stage: ResultStage 5 (count at <unknown>:0)
+26/12/06 08:22:44 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 4)
+26/12/06 08:22:44 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:44 INFO DAGScheduler: Submitting ResultStage 5 (MapPartitionsRDD[20] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_8 stored as values in memory (estimated size 12.5 KiB, free 434.1 MiB)
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_8_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 434.1 MiB)
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on master:43413 (size: 5.9 KiB, free: 434.4 MiB)
+26/12/06 08:22:44 INFO SparkContext: Created broadcast 8 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:44 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 5 (MapPartitionsRDD[20] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:44 INFO TaskSchedulerImpl: Adding task set 5.0 with 1 tasks resource profile 0
+26/12/06 08:22:44 INFO TaskSetManager: Starting task 0.0 in stage 5.0 (TID 4) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_8_piece0 in memory on 172.23.0.4:39715 (size: 5.9 KiB, free: 434.4 MiB)
+26/12/06 08:22:44 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 0 to 172.23.0.4:48718
+26/12/06 08:22:44 INFO TaskSetManager: Finished task 0.0 in stage 5.0 (TID 4) in 222 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:44 INFO TaskSchedulerImpl: Removed TaskSet 5.0, whose tasks have all completed, from pool 
+26/12/06 08:22:44 INFO DAGScheduler: ResultStage 5 (count at <unknown>:0) finished in 0.241 s
+26/12/06 08:22:44 INFO DAGScheduler: Job 4 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:44 INFO TaskSchedulerImpl: Killing all running tasks in stage 5: Stage finished
+26/12/06 08:22:44 INFO DAGScheduler: Job 4 finished: count at <unknown>:0, took 0.259947 s
+Всего строк в исходном DataFrame: 1000
+26/12/06 08:22:44 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:44 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+26/12/06 08:22:44 INFO CodeGenerator: Code generated in 17.723387 ms
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_9 stored as values in memory (estimated size 199.5 KiB, free 433.9 MiB)
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_9_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.9 MiB)
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:44 INFO SparkContext: Created broadcast 9 from count at <unknown>:0
+26/12/06 08:22:44 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:44 INFO DAGScheduler: Registering RDD 24 (count at <unknown>:0) as input to shuffle 1
+26/12/06 08:22:44 INFO DAGScheduler: Got map stage job 5 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:44 INFO DAGScheduler: Final stage: ShuffleMapStage 6 (count at <unknown>:0)
+26/12/06 08:22:44 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:44 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:44 INFO DAGScheduler: Submitting ShuffleMapStage 6 (MapPartitionsRDD[24] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_10 stored as values in memory (estimated size 18.7 KiB, free 433.9 MiB)
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_10_piece0 stored as bytes in memory (estimated size 9.2 KiB, free 433.9 MiB)
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on master:43413 (size: 9.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:44 INFO SparkContext: Created broadcast 10 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:44 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 6 (MapPartitionsRDD[24] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:44 INFO TaskSchedulerImpl: Adding task set 6.0 with 1 tasks resource profile 0
+26/12/06 08:22:44 INFO TaskSetManager: Starting task 0.0 in stage 6.0 (TID 5) (172.23.0.5, executor 0, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_10_piece0 in memory on 172.23.0.5:44171 (size: 9.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_9_piece0 in memory on 172.23.0.5:44171 (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:44 INFO TaskSetManager: Finished task 0.0 in stage 6.0 (TID 5) in 337 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:44 INFO TaskSchedulerImpl: Removed TaskSet 6.0, whose tasks have all completed, from pool 
+26/12/06 08:22:44 INFO DAGScheduler: ShuffleMapStage 6 (count at <unknown>:0) finished in 0.354 s
+26/12/06 08:22:44 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:44 INFO DAGScheduler: running: Set()
+26/12/06 08:22:44 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:44 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:44 INFO SparkContext: Starting job: count at <unknown>:0
+26/12/06 08:22:44 INFO DAGScheduler: Got job 6 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:44 INFO DAGScheduler: Final stage: ResultStage 8 (count at <unknown>:0)
+26/12/06 08:22:44 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 7)
+26/12/06 08:22:44 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:44 INFO DAGScheduler: Submitting ResultStage 8 (MapPartitionsRDD[27] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_11 stored as values in memory (estimated size 12.5 KiB, free 433.9 MiB)
+26/12/06 08:22:44 INFO MemoryStore: Block broadcast_11_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 433.9 MiB)
+26/12/06 08:22:44 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on master:43413 (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:44 INFO SparkContext: Created broadcast 11 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:44 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 8 (MapPartitionsRDD[27] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:45 INFO TaskSchedulerImpl: Adding task set 8.0 with 1 tasks resource profile 0
+26/12/06 08:22:45 INFO TaskSetManager: Starting task 0.0 in stage 8.0 (TID 6) (172.23.0.5, executor 0, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:45 INFO BlockManagerInfo: Added broadcast_11_piece0 in memory on 172.23.0.5:44171 (size: 5.9 KiB, free: 434.4 MiB)
+26/12/06 08:22:45 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 1 to 172.23.0.5:52276
+26/12/06 08:22:45 INFO TaskSetManager: Finished task 0.0 in stage 8.0 (TID 6) in 162 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:45 INFO TaskSchedulerImpl: Removed TaskSet 8.0, whose tasks have all completed, from pool 
+26/12/06 08:22:45 INFO DAGScheduler: ResultStage 8 (count at <unknown>:0) finished in 0.176 s
+26/12/06 08:22:45 INFO DAGScheduler: Job 6 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:45 INFO TaskSchedulerImpl: Killing all running tasks in stage 8: Stage finished
+26/12/06 08:22:45 INFO DAGScheduler: Job 6 finished: count at <unknown>:0, took 0.182409 s
+Строк после фильтрации: 1000
+=== Агрегация по продуктам ===
+26/12/06 08:22:45 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:45 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+26/12/06 08:22:45 INFO CodeGenerator: Code generated in 72.037536 ms
+26/12/06 08:22:45 INFO MemoryStore: Block broadcast_12 stored as values in memory (estimated size 199.5 KiB, free 433.7 MiB)
+26/12/06 08:22:45 INFO MemoryStore: Block broadcast_12_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.6 MiB)
+26/12/06 08:22:45 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:45 INFO SparkContext: Created broadcast 12 from count at <unknown>:0
+26/12/06 08:22:45 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:45 INFO DAGScheduler: Registering RDD 31 (count at <unknown>:0) as input to shuffle 2
+26/12/06 08:22:45 INFO DAGScheduler: Got map stage job 7 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:45 INFO DAGScheduler: Final stage: ShuffleMapStage 9 (count at <unknown>:0)
+26/12/06 08:22:45 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:45 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:45 INFO DAGScheduler: Submitting ShuffleMapStage 9 (MapPartitionsRDD[31] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:45 INFO MemoryStore: Block broadcast_13 stored as values in memory (estimated size 38.6 KiB, free 433.6 MiB)
+26/12/06 08:22:45 INFO MemoryStore: Block broadcast_13_piece0 stored as bytes in memory (estimated size 18.1 KiB, free 433.6 MiB)
+26/12/06 08:22:45 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on master:43413 (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:45 INFO SparkContext: Created broadcast 13 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:45 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 9 (MapPartitionsRDD[31] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:45 INFO TaskSchedulerImpl: Adding task set 9.0 with 1 tasks resource profile 0
+26/12/06 08:22:45 INFO TaskSetManager: Starting task 0.0 in stage 9.0 (TID 7) (172.23.0.5, executor 0, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:45 INFO BlockManagerInfo: Added broadcast_13_piece0 in memory on 172.23.0.5:44171 (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:45 INFO BlockManagerInfo: Added broadcast_12_piece0 in memory on 172.23.0.5:44171 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:45 INFO TaskSetManager: Finished task 0.0 in stage 9.0 (TID 7) in 474 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:45 INFO TaskSchedulerImpl: Removed TaskSet 9.0, whose tasks have all completed, from pool 
+26/12/06 08:22:45 INFO DAGScheduler: ShuffleMapStage 9 (count at <unknown>:0) finished in 0.488 s
+26/12/06 08:22:45 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:45 INFO DAGScheduler: running: Set()
+26/12/06 08:22:45 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:45 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:45 INFO ShufflePartitionsUtil: For shuffle(2), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/06 08:22:46 INFO CodeGenerator: Code generated in 41.444854 ms
+26/12/06 08:22:46 INFO DAGScheduler: Registering RDD 34 (count at <unknown>:0) as input to shuffle 3
+26/12/06 08:22:46 INFO DAGScheduler: Got map stage job 8 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:46 INFO DAGScheduler: Final stage: ShuffleMapStage 11 (count at <unknown>:0)
+26/12/06 08:22:46 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 10)
+26/12/06 08:22:46 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:46 INFO DAGScheduler: Submitting ShuffleMapStage 11 (MapPartitionsRDD[34] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_14 stored as values in memory (estimated size 47.9 KiB, free 433.5 MiB)
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_14_piece0 stored as bytes in memory (estimated size 22.1 KiB, free 433.5 MiB)
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on master:43413 (size: 22.1 KiB, free: 434.2 MiB)
+26/12/06 08:22:46 INFO SparkContext: Created broadcast 14 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:46 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 11 (MapPartitionsRDD[34] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Adding task set 11.0 with 1 tasks resource profile 0
+26/12/06 08:22:46 INFO TaskSetManager: Starting task 0.0 in stage 11.0 (TID 8) (172.23.0.5, executor 0, partition 0, NODE_LOCAL, 7608 bytes) 
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_14_piece0 in memory on 172.23.0.5:44171 (size: 22.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:46 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 2 to 172.23.0.5:52276
+26/12/06 08:22:46 INFO TaskSetManager: Finished task 0.0 in stage 11.0 (TID 8) in 141 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Removed TaskSet 11.0, whose tasks have all completed, from pool 
+26/12/06 08:22:46 INFO DAGScheduler: ShuffleMapStage 11 (count at <unknown>:0) finished in 0.154 s
+26/12/06 08:22:46 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:46 INFO DAGScheduler: running: Set()
+26/12/06 08:22:46 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:46 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:46 INFO CodeGenerator: Code generated in 10.714731 ms
+26/12/06 08:22:46 INFO SparkContext: Starting job: count at <unknown>:0
+26/12/06 08:22:46 INFO DAGScheduler: Got job 9 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:46 INFO DAGScheduler: Final stage: ResultStage 14 (count at <unknown>:0)
+26/12/06 08:22:46 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 13)
+26/12/06 08:22:46 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:46 INFO DAGScheduler: Submitting ResultStage 14 (MapPartitionsRDD[37] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_15 stored as values in memory (estimated size 12.5 KiB, free 433.5 MiB)
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_15_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 433.5 MiB)
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on master:43413 (size: 5.9 KiB, free: 434.2 MiB)
+26/12/06 08:22:46 INFO SparkContext: Created broadcast 15 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:46 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 14 (MapPartitionsRDD[37] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Adding task set 14.0 with 1 tasks resource profile 0
+26/12/06 08:22:46 INFO TaskSetManager: Starting task 0.0 in stage 14.0 (TID 9) (172.23.0.5, executor 0, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_15_piece0 in memory on 172.23.0.5:44171 (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:46 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 3 to 172.23.0.5:52276
+26/12/06 08:22:46 INFO TaskSetManager: Finished task 0.0 in stage 14.0 (TID 9) in 61 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Removed TaskSet 14.0, whose tasks have all completed, from pool 
+26/12/06 08:22:46 INFO DAGScheduler: ResultStage 14 (count at <unknown>:0) finished in 0.074 s
+26/12/06 08:22:46 INFO DAGScheduler: Job 9 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Killing all running tasks in stage 14: Stage finished
+26/12/06 08:22:46 INFO DAGScheduler: Job 9 finished: count at <unknown>:0, took 0.080625 s
+Строк в result: 12
+26/12/06 08:22:46 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:46 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+26/12/06 08:22:46 INFO CodeGenerator: Code generated in 57.333845 ms
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_16 stored as values in memory (estimated size 199.5 KiB, free 433.3 MiB)
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_16_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.3 MiB)
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_16_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:46 INFO SparkContext: Created broadcast 16 from showString at <unknown>:0
+26/12/06 08:22:46 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:46 INFO DAGScheduler: Registering RDD 41 (showString at <unknown>:0) as input to shuffle 4
+26/12/06 08:22:46 INFO DAGScheduler: Got map stage job 10 (showString at <unknown>:0) with 1 output partitions
+26/12/06 08:22:46 INFO DAGScheduler: Final stage: ShuffleMapStage 15 (showString at <unknown>:0)
+26/12/06 08:22:46 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:46 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:46 INFO DAGScheduler: Submitting ShuffleMapStage 15 (MapPartitionsRDD[41] at showString at <unknown>:0), which has no missing parents
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_17 stored as values in memory (estimated size 48.0 KiB, free 433.2 MiB)
+26/12/06 08:22:46 INFO MemoryStore: Block broadcast_17_piece0 stored as bytes in memory (estimated size 21.7 KiB, free 433.2 MiB)
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_17_piece0 in memory on master:43413 (size: 21.7 KiB, free: 434.2 MiB)
+26/12/06 08:22:46 INFO SparkContext: Created broadcast 17 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:46 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 15 (MapPartitionsRDD[41] at showString at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Adding task set 15.0 with 1 tasks resource profile 0
+26/12/06 08:22:46 INFO TaskSetManager: Starting task 0.0 in stage 15.0 (TID 10) (172.23.0.5, executor 0, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_17_piece0 in memory on 172.23.0.5:44171 (size: 21.7 KiB, free: 434.3 MiB)
+26/12/06 08:22:46 INFO BlockManagerInfo: Added broadcast_16_piece0 in memory on 172.23.0.5:44171 (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:46 INFO TaskSetManager: Finished task 0.0 in stage 15.0 (TID 10) in 290 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:46 INFO TaskSchedulerImpl: Removed TaskSet 15.0, whose tasks have all completed, from pool 
+26/12/06 08:22:46 INFO DAGScheduler: ShuffleMapStage 15 (showString at <unknown>:0) finished in 0.302 s
+26/12/06 08:22:46 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:46 INFO DAGScheduler: running: Set()
+26/12/06 08:22:47 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:47 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:47 INFO ShufflePartitionsUtil: For shuffle(4), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/06 08:22:47 INFO CodeGenerator: Code generated in 32.536097 ms
+26/12/06 08:22:47 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/06 08:22:47 INFO CodeGenerator: Code generated in 24.888137 ms
+26/12/06 08:22:47 INFO SparkContext: Starting job: showString at <unknown>:0
+26/12/06 08:22:47 INFO DAGScheduler: Got job 11 (showString at <unknown>:0) with 1 output partitions
+26/12/06 08:22:47 INFO DAGScheduler: Final stage: ResultStage 17 (showString at <unknown>:0)
+26/12/06 08:22:47 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 16)
+26/12/06 08:22:47 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:47 INFO DAGScheduler: Submitting ResultStage 17 (MapPartitionsRDD[45] at showString at <unknown>:0), which has no missing parents
+26/12/06 08:22:47 INFO MemoryStore: Block broadcast_18 stored as values in memory (estimated size 52.1 KiB, free 433.1 MiB)
+26/12/06 08:22:47 INFO MemoryStore: Block broadcast_18_piece0 stored as bytes in memory (estimated size 23.5 KiB, free 433.1 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Added broadcast_18_piece0 in memory on master:43413 (size: 23.5 KiB, free: 434.1 MiB)
+26/12/06 08:22:47 INFO SparkContext: Created broadcast 18 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:47 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 17 (MapPartitionsRDD[45] at showString at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:47 INFO TaskSchedulerImpl: Adding task set 17.0 with 1 tasks resource profile 0
+26/12/06 08:22:47 INFO TaskSetManager: Starting task 0.0 in stage 17.0 (TID 11) (172.23.0.5, executor 0, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_17_piece0 on master:43413 in memory (size: 21.7 KiB, free: 434.2 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_17_piece0 on 172.23.0.5:44171 in memory (size: 21.7 KiB, free: 434.2 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Added broadcast_18_piece0 in memory on 172.23.0.5:44171 (size: 23.5 KiB, free: 434.2 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_6_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_6_piece0 on 172.23.0.4:39715 in memory (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_12_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_12_piece0 on 172.23.0.5:44171 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_9_piece0 on 172.23.0.5:44171 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_9_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_11_piece0 on 172.23.0.5:44171 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_11_piece0 on master:43413 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_10_piece0 on master:43413 in memory (size: 9.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_10_piece0 on 172.23.0.5:44171 in memory (size: 9.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_15_piece0 on master:43413 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 4 to 172.23.0.5:52276
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_15_piece0 on 172.23.0.5:44171 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_7_piece0 on master:43413 in memory (size: 8.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_7_piece0 on 172.23.0.4:39715 in memory (size: 8.9 KiB, free: 434.4 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_8_piece0 on master:43413 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_8_piece0 on 172.23.0.4:39715 in memory (size: 5.9 KiB, free: 434.4 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_13_piece0 on master:43413 in memory (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_13_piece0 on 172.23.0.5:44171 in memory (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_14_piece0 on master:43413 in memory (size: 22.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Removed broadcast_14_piece0 on 172.23.0.5:44171 in memory (size: 22.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO TaskSetManager: Finished task 0.0 in stage 17.0 (TID 11) in 390 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:47 INFO TaskSchedulerImpl: Removed TaskSet 17.0, whose tasks have all completed, from pool 
+26/12/06 08:22:47 INFO DAGScheduler: ResultStage 17 (showString at <unknown>:0) finished in 0.438 s
+26/12/06 08:22:47 INFO DAGScheduler: Job 11 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:47 INFO TaskSchedulerImpl: Killing all running tasks in stage 17: Stage finished
+26/12/06 08:22:47 INFO DAGScheduler: Job 11 finished: showString at <unknown>:0, took 0.447326 s
+26/12/06 08:22:47 INFO CodeGenerator: Code generated in 18.357153 ms
+26/12/06 08:22:47 INFO CodeGenerator: Code generated in 14.926843 ms
++-----------------------+------------------+------------+
+|Product Name           |Avg_Rating        |Review_Count|
++-----------------------+------------------+------------+
+|Samsung Galaxy A54     |3.088888888888889 |90          |
+|Samsung Refrigerator   |3.077777777777778 |90          |
+|Samsung Crystal UHD TV |3.0121951219512195|82          |
+|Samsung Galaxy S22     |2.9873417721518987|79          |
+|Samsung Washing Machine|2.9770114942528734|87          |
+|Samsung Galaxy Watch6  |2.9529411764705884|85          |
+|Samsung Galaxy Buds2   |2.9402985074626864|67          |
+|Samsung Soundbar       |2.922222222222222 |90          |
+|Samsung Galaxy S23     |2.8823529411764706|85          |
+|Samsung Air Conditioner|2.8615384615384616|65          |
+|Samsung QLED TV        |2.825             |80          |
+|Samsung Galaxy Z Fold5 |2.79              |100         |
++-----------------------+------------------+------------+
+
+=== Ежемесячная статистика ===
+26/12/06 08:22:47 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:47 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+26/12/06 08:22:47 INFO CodeGenerator: Code generated in 46.75338 ms
+26/12/06 08:22:47 INFO MemoryStore: Block broadcast_19 stored as values in memory (estimated size 199.5 KiB, free 433.9 MiB)
+26/12/06 08:22:47 INFO MemoryStore: Block broadcast_19_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.9 MiB)
+26/12/06 08:22:47 INFO BlockManagerInfo: Added broadcast_19_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:47 INFO SparkContext: Created broadcast 19 from showString at <unknown>:0
+26/12/06 08:22:48 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:48 INFO DAGScheduler: Registering RDD 49 (showString at <unknown>:0) as input to shuffle 5
+26/12/06 08:22:48 INFO DAGScheduler: Got map stage job 12 (showString at <unknown>:0) with 1 output partitions
+26/12/06 08:22:48 INFO DAGScheduler: Final stage: ShuffleMapStage 18 (showString at <unknown>:0)
+26/12/06 08:22:48 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:48 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:48 INFO DAGScheduler: Submitting ShuffleMapStage 18 (MapPartitionsRDD[49] at showString at <unknown>:0), which has no missing parents
+26/12/06 08:22:48 INFO MemoryStore: Block broadcast_20 stored as values in memory (estimated size 51.5 KiB, free 433.8 MiB)
+26/12/06 08:22:48 INFO MemoryStore: Block broadcast_20_piece0 stored as bytes in memory (estimated size 23.0 KiB, free 433.8 MiB)
+26/12/06 08:22:48 INFO BlockManagerInfo: Added broadcast_20_piece0 in memory on master:43413 (size: 23.0 KiB, free: 434.3 MiB)
+26/12/06 08:22:48 INFO SparkContext: Created broadcast 20 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:48 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 18 (MapPartitionsRDD[49] at showString at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:48 INFO TaskSchedulerImpl: Adding task set 18.0 with 1 tasks resource profile 0
+26/12/06 08:22:48 INFO TaskSetManager: Starting task 0.0 in stage 18.0 (TID 12) (172.23.0.4, executor 1, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:48 INFO BlockManagerInfo: Added broadcast_20_piece0 in memory on 172.23.0.4:39715 (size: 23.0 KiB, free: 434.4 MiB)
+26/12/06 08:22:48 INFO BlockManagerInfo: Added broadcast_19_piece0 in memory on 172.23.0.4:39715 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:48 INFO TaskSetManager: Finished task 0.0 in stage 18.0 (TID 12) in 770 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:48 INFO TaskSchedulerImpl: Removed TaskSet 18.0, whose tasks have all completed, from pool 
+26/12/06 08:22:48 INFO DAGScheduler: ShuffleMapStage 18 (showString at <unknown>:0) finished in 0.785 s
+26/12/06 08:22:48 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:48 INFO DAGScheduler: running: Set()
+26/12/06 08:22:48 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:48 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:48 INFO ShufflePartitionsUtil: For shuffle(5), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/06 08:22:48 INFO CodeGenerator: Code generated in 8.732382 ms
+26/12/06 08:22:48 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/06 08:22:48 INFO CodeGenerator: Code generated in 23.264698 ms
+26/12/06 08:22:48 INFO SparkContext: Starting job: showString at <unknown>:0
+26/12/06 08:22:48 INFO DAGScheduler: Got job 13 (showString at <unknown>:0) with 1 output partitions
+26/12/06 08:22:48 INFO DAGScheduler: Final stage: ResultStage 20 (showString at <unknown>:0)
+26/12/06 08:22:48 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 19)
+26/12/06 08:22:48 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:48 INFO DAGScheduler: Submitting ResultStage 20 (MapPartitionsRDD[53] at showString at <unknown>:0), which has no missing parents
+26/12/06 08:22:48 INFO MemoryStore: Block broadcast_21 stored as values in memory (estimated size 55.1 KiB, free 433.7 MiB)
+26/12/06 08:22:48 INFO MemoryStore: Block broadcast_21_piece0 stored as bytes in memory (estimated size 24.6 KiB, free 433.7 MiB)
+26/12/06 08:22:48 INFO BlockManagerInfo: Added broadcast_21_piece0 in memory on master:43413 (size: 24.6 KiB, free: 434.3 MiB)
+26/12/06 08:22:48 INFO SparkContext: Created broadcast 21 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:48 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 20 (MapPartitionsRDD[53] at showString at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:48 INFO TaskSchedulerImpl: Adding task set 20.0 with 1 tasks resource profile 0
+26/12/06 08:22:48 INFO TaskSetManager: Starting task 0.0 in stage 20.0 (TID 13) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:48 INFO BlockManagerInfo: Added broadcast_21_piece0 in memory on 172.23.0.4:39715 (size: 24.6 KiB, free: 434.3 MiB)
+26/12/06 08:22:49 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 5 to 172.23.0.4:48718
+26/12/06 08:22:49 INFO TaskSetManager: Finished task 0.0 in stage 20.0 (TID 13) in 195 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Removed TaskSet 20.0, whose tasks have all completed, from pool 
+26/12/06 08:22:49 INFO DAGScheduler: ResultStage 20 (showString at <unknown>:0) finished in 0.206 s
+26/12/06 08:22:49 INFO DAGScheduler: Job 13 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Killing all running tasks in stage 20: Stage finished
+26/12/06 08:22:49 INFO DAGScheduler: Job 13 finished: showString at <unknown>:0, took 0.212996 s
+26/12/06 08:22:49 INFO CodeGenerator: Code generated in 14.087046 ms
+26/12/06 08:22:49 INFO CodeGenerator: Code generated in 10.772811 ms
++----+-----+------------------+--------------------+
+|Year|Month|Monthly_Avg_Rating|Monthly_Review_Count|
++----+-----+------------------+--------------------+
+|2023|    1|               3.0|                   5|
+|2023|    2|               3.0|                  42|
+|2023|    3|3.0638297872340425|                  47|
+|2023|    4|2.6666666666666665|                  36|
+|2023|    5|3.1052631578947367|                  38|
+|2023|    6|2.8863636363636362|                  44|
+|2023|    7|3.0952380952380953|                  42|
+|2023|    8|2.9148936170212765|                  47|
+|2023|    9|              3.25|                  32|
+|2023|   10|2.8666666666666667|                  45|
+|2023|   11|2.9393939393939394|                  33|
+|2023|   12|2.7857142857142856|                  28|
+|2024|    1|3.1578947368421053|                  57|
+|2024|    2| 2.727272727272727|                  44|
+|2024|    3|             3.075|                  40|
+|2024|    4|3.2222222222222223|                  45|
+|2024|    5| 3.085714285714286|                  35|
+|2024|    6| 2.869565217391304|                  46|
+|2024|    7|2.5609756097560976|                  41|
+|2024|    8|               3.0|                  48|
++----+-----+------------------+--------------------+
+only showing top 20 rows
+
+26/12/06 08:22:49 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:49 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_22 stored as values in memory (estimated size 199.5 KiB, free 433.5 MiB)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_22_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.5 MiB)
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_22_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO SparkContext: Created broadcast 22 from count at <unknown>:0
+26/12/06 08:22:49 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:49 INFO DAGScheduler: Registering RDD 57 (count at <unknown>:0) as input to shuffle 6
+26/12/06 08:22:49 INFO DAGScheduler: Got map stage job 14 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:49 INFO DAGScheduler: Final stage: ShuffleMapStage 21 (count at <unknown>:0)
+26/12/06 08:22:49 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:49 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:49 INFO DAGScheduler: Submitting ShuffleMapStage 21 (MapPartitionsRDD[57] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_23 stored as values in memory (estimated size 38.6 KiB, free 433.5 MiB)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_23_piece0 stored as bytes in memory (estimated size 18.1 KiB, free 433.4 MiB)
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_23_piece0 in memory on master:43413 (size: 18.1 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO SparkContext: Created broadcast 23 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:49 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 21 (MapPartitionsRDD[57] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Adding task set 21.0 with 1 tasks resource profile 0
+26/12/06 08:22:49 INFO TaskSetManager: Starting task 0.0 in stage 21.0 (TID 14) (172.23.0.4, executor 1, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_23_piece0 in memory on 172.23.0.4:39715 (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_22_piece0 in memory on 172.23.0.4:39715 (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:49 INFO TaskSetManager: Finished task 0.0 in stage 21.0 (TID 14) in 202 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Removed TaskSet 21.0, whose tasks have all completed, from pool 
+26/12/06 08:22:49 INFO DAGScheduler: ShuffleMapStage 21 (count at <unknown>:0) finished in 0.215 s
+26/12/06 08:22:49 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:49 INFO DAGScheduler: running: Set()
+26/12/06 08:22:49 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:49 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:49 INFO ShufflePartitionsUtil: For shuffle(6), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/06 08:22:49 INFO DAGScheduler: Registering RDD 60 (count at <unknown>:0) as input to shuffle 7
+26/12/06 08:22:49 INFO DAGScheduler: Got map stage job 15 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:49 INFO DAGScheduler: Final stage: ShuffleMapStage 23 (count at <unknown>:0)
+26/12/06 08:22:49 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 22)
+26/12/06 08:22:49 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:49 INFO DAGScheduler: Submitting ShuffleMapStage 23 (MapPartitionsRDD[60] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_24 stored as values in memory (estimated size 47.9 KiB, free 433.4 MiB)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_24_piece0 stored as bytes in memory (estimated size 22.1 KiB, free 433.4 MiB)
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_24_piece0 in memory on master:43413 (size: 22.1 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO SparkContext: Created broadcast 24 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:49 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 23 (MapPartitionsRDD[60] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Adding task set 23.0 with 1 tasks resource profile 0
+26/12/06 08:22:49 INFO TaskSetManager: Starting task 0.0 in stage 23.0 (TID 15) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7608 bytes) 
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_24_piece0 in memory on 172.23.0.4:39715 (size: 22.1 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 6 to 172.23.0.4:48718
+26/12/06 08:22:49 INFO TaskSetManager: Finished task 0.0 in stage 23.0 (TID 15) in 126 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Removed TaskSet 23.0, whose tasks have all completed, from pool 
+26/12/06 08:22:49 INFO DAGScheduler: ShuffleMapStage 23 (count at <unknown>:0) finished in 0.140 s
+26/12/06 08:22:49 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:49 INFO DAGScheduler: running: Set()
+26/12/06 08:22:49 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:49 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:49 INFO SparkContext: Starting job: count at <unknown>:0
+26/12/06 08:22:49 INFO DAGScheduler: Got job 16 (count at <unknown>:0) with 1 output partitions
+26/12/06 08:22:49 INFO DAGScheduler: Final stage: ResultStage 26 (count at <unknown>:0)
+26/12/06 08:22:49 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 25)
+26/12/06 08:22:49 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:49 INFO DAGScheduler: Submitting ResultStage 26 (MapPartitionsRDD[63] at count at <unknown>:0), which has no missing parents
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_25 stored as values in memory (estimated size 12.5 KiB, free 433.4 MiB)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_25_piece0 stored as bytes in memory (estimated size 5.9 KiB, free 433.3 MiB)
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_25_piece0 in memory on master:43413 (size: 5.9 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO SparkContext: Created broadcast 25 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:49 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 26 (MapPartitionsRDD[63] at count at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Adding task set 26.0 with 1 tasks resource profile 0
+26/12/06 08:22:49 INFO TaskSetManager: Starting task 0.0 in stage 26.0 (TID 16) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_25_piece0 in memory on 172.23.0.4:39715 (size: 5.9 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 7 to 172.23.0.4:48718
+26/12/06 08:22:49 INFO TaskSetManager: Finished task 0.0 in stage 26.0 (TID 16) in 59 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Removed TaskSet 26.0, whose tasks have all completed, from pool 
+26/12/06 08:22:49 INFO DAGScheduler: ResultStage 26 (count at <unknown>:0) finished in 0.070 s
+26/12/06 08:22:49 INFO DAGScheduler: Job 16 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:49 INFO TaskSchedulerImpl: Killing all running tasks in stage 26: Stage finished
+26/12/06 08:22:49 INFO DAGScheduler: Job 16 finished: count at <unknown>:0, took 0.076215 s
+=== Физический план выполнения ===
+26/12/06 08:22:49 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:49 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+== Physical Plan ==
+AdaptiveSparkPlan (9)
++- Sort (8)
+   +- Exchange (7)
+      +- HashAggregate (6)
+         +- Exchange (5)
+            +- HashAggregate (4)
+               +- Project (3)
+                  +- Filter (2)
+                     +- Scan csv  (1)
+
+
+(1) Scan csv 
+Output [4]: [Review ID#17, Product Name#18, Review Text#19, Rating#20]
+Batched: false
+Location: InMemoryFileIndex [file:/opt/spark/work-dir/samsung_customer_reviews.csv]
+PushedFilters: [IsNotNull(Review Text)]
+ReadSchema: struct<Review ID:string,Product Name:string,Review Text:string,Rating:int>
+
+(2) Filter
+Input [4]: [Review ID#17, Product Name#18, Review Text#19, Rating#20]
+Condition : (isnotnull(Review Text#19) AND (length(Review Text#19) > 0))
+
+(3) Project
+Output [3]: [Review ID#17, Product Name#18, Rating#20]
+Input [4]: [Review ID#17, Product Name#18, Review Text#19, Rating#20]
+
+(4) HashAggregate
+Input [3]: [Review ID#17, Product Name#18, Rating#20]
+Keys [1]: [Product Name#18]
+Functions [2]: [partial_avg(Rating#20), partial_count(Review ID#17)]
+Aggregate Attributes [3]: [sum#144, count#145L, count#146L]
+Results [4]: [Product Name#18, sum#147, count#148L, count#149L]
+
+(5) Exchange
+Input [4]: [Product Name#18, sum#147, count#148L, count#149L]
+Arguments: hashpartitioning(Product Name#18, 200), ENSURE_REQUIREMENTS, [plan_id=456]
+
+(6) HashAggregate
+Input [4]: [Product Name#18, sum#147, count#148L, count#149L]
+Keys [1]: [Product Name#18]
+Functions [2]: [avg(Rating#20), count(Review ID#17)]
+Aggregate Attributes [2]: [avg(Rating#20)#118, count(Review ID#17)#120L]
+Results [3]: [Product Name#18, avg(Rating#20)#118 AS Avg_Rating#119, count(Review ID#17)#120L AS Review_Count#121L]
+
+(7) Exchange
+Input [3]: [Product Name#18, Avg_Rating#119, Review_Count#121L]
+Arguments: rangepartitioning(Avg_Rating#119 DESC NULLS LAST, Review_Count#121L DESC NULLS LAST, 200), ENSURE_REQUIREMENTS, [plan_id=459]
+
+(8) Sort
+Input [3]: [Product Name#18, Avg_Rating#119, Review_Count#121L]
+Arguments: [Avg_Rating#119 DESC NULLS LAST, Review_Count#121L DESC NULLS LAST], true, 0
+
+(9) AdaptiveSparkPlan
+Output [3]: [Product Name#18, Avg_Rating#119, Review_Count#121L]
+Arguments: isFinalPlan=false
+
+
+26/12/06 08:22:49 INFO FileSourceStrategy: Pushed Filters: IsNotNull(Review Text)
+26/12/06 08:22:49 INFO FileSourceStrategy: Post-Scan Filters: isnotnull(Review Text#19),(length(Review Text#19) > 0)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_26 stored as values in memory (estimated size 199.5 KiB, free 433.2 MiB)
+26/12/06 08:22:49 INFO MemoryStore: Block broadcast_26_piece0 stored as bytes in memory (estimated size 34.2 KiB, free 433.1 MiB)
+26/12/06 08:22:49 INFO BlockManagerInfo: Added broadcast_26_piece0 in memory on master:43413 (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:49 INFO SparkContext: Created broadcast 26 from parquet at <unknown>:0
+26/12/06 08:22:49 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:50 INFO DAGScheduler: Registering RDD 67 (parquet at <unknown>:0) as input to shuffle 8
+26/12/06 08:22:50 INFO DAGScheduler: Got map stage job 17 (parquet at <unknown>:0) with 1 output partitions
+26/12/06 08:22:50 INFO DAGScheduler: Final stage: ShuffleMapStage 27 (parquet at <unknown>:0)
+26/12/06 08:22:50 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:50 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:50 INFO DAGScheduler: Submitting ShuffleMapStage 27 (MapPartitionsRDD[67] at parquet at <unknown>:0), which has no missing parents
+26/12/06 08:22:50 INFO MemoryStore: Block broadcast_27 stored as values in memory (estimated size 48.5 KiB, free 433.1 MiB)
+26/12/06 08:22:50 INFO MemoryStore: Block broadcast_27_piece0 stored as bytes in memory (estimated size 22.0 KiB, free 433.1 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_27_piece0 in memory on master:43413 (size: 22.0 KiB, free: 434.1 MiB)
+26/12/06 08:22:50 INFO SparkContext: Created broadcast 27 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:50 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 27 (MapPartitionsRDD[67] at parquet at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Adding task set 27.0 with 1 tasks resource profile 0
+26/12/06 08:22:50 INFO TaskSetManager: Starting task 0.0 in stage 27.0 (TID 17) (172.23.0.4, executor 1, partition 0, PROCESS_LOCAL, 8226 bytes) 
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_27_piece0 in memory on 172.23.0.4:39715 (size: 22.0 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_26_piece0 in memory on 172.23.0.4:39715 (size: 34.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO TaskSetManager: Finished task 0.0 in stage 27.0 (TID 17) in 224 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Removed TaskSet 27.0, whose tasks have all completed, from pool 
+26/12/06 08:22:50 INFO DAGScheduler: ShuffleMapStage 27 (parquet at <unknown>:0) finished in 0.239 s
+26/12/06 08:22:50 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:50 INFO DAGScheduler: running: Set()
+26/12/06 08:22:50 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:50 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:50 INFO ShufflePartitionsUtil: For shuffle(8), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/06 08:22:50 INFO HashAggregateExec: spark.sql.codegen.aggregate.map.twolevel.enabled is set to true, but current version of codegened fast hashmap does not support this aggregate.
+26/12/06 08:22:50 INFO CodeGenerator: Code generated in 11.810282 ms
+26/12/06 08:22:50 INFO SparkContext: Starting job: parquet at <unknown>:0
+26/12/06 08:22:50 INFO DAGScheduler: Got job 18 (parquet at <unknown>:0) with 1 output partitions
+26/12/06 08:22:50 INFO DAGScheduler: Final stage: ResultStage 29 (parquet at <unknown>:0)
+26/12/06 08:22:50 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 28)
+26/12/06 08:22:50 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:50 INFO DAGScheduler: Submitting ResultStage 29 (MapPartitionsRDD[72] at parquet at <unknown>:0), which has no missing parents
+26/12/06 08:22:50 INFO MemoryStore: Block broadcast_28 stored as values in memory (estimated size 52.6 KiB, free 433.0 MiB)
+26/12/06 08:22:50 INFO MemoryStore: Block broadcast_28_piece0 stored as bytes in memory (estimated size 23.9 KiB, free 433.0 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_28_piece0 in memory on master:43413 (size: 23.9 KiB, free: 434.1 MiB)
+26/12/06 08:22:50 INFO SparkContext: Created broadcast 28 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:50 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 29 (MapPartitionsRDD[72] at parquet at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Adding task set 29.0 with 1 tasks resource profile 0
+26/12/06 08:22:50 INFO TaskSetManager: Starting task 0.0 in stage 29.0 (TID 18) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_28_piece0 in memory on 172.23.0.4:39715 (size: 23.9 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 8 to 172.23.0.4:48718
+26/12/06 08:22:50 INFO TaskSetManager: Finished task 0.0 in stage 29.0 (TID 18) in 108 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Removed TaskSet 29.0, whose tasks have all completed, from pool 
+26/12/06 08:22:50 INFO DAGScheduler: ResultStage 29 (parquet at <unknown>:0) finished in 0.118 s
+26/12/06 08:22:50 INFO DAGScheduler: Job 18 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Killing all running tasks in stage 29: Stage finished
+26/12/06 08:22:50 INFO DAGScheduler: Job 18 finished: parquet at <unknown>:0, took 0.124431 s
+26/12/06 08:22:50 INFO DAGScheduler: Registering RDD 73 (parquet at <unknown>:0) as input to shuffle 9
+26/12/06 08:22:50 INFO DAGScheduler: Got map stage job 19 (parquet at <unknown>:0) with 1 output partitions
+26/12/06 08:22:50 INFO DAGScheduler: Final stage: ShuffleMapStage 31 (parquet at <unknown>:0)
+26/12/06 08:22:50 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 30)
+26/12/06 08:22:50 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:50 INFO DAGScheduler: Submitting ShuffleMapStage 31 (MapPartitionsRDD[73] at parquet at <unknown>:0), which has no missing parents
+26/12/06 08:22:50 INFO MemoryStore: Block broadcast_29 stored as values in memory (estimated size 53.5 KiB, free 432.9 MiB)
+26/12/06 08:22:50 INFO MemoryStore: Block broadcast_29_piece0 stored as bytes in memory (estimated size 24.2 KiB, free 432.9 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_29_piece0 in memory on master:43413 (size: 24.2 KiB, free: 434.1 MiB)
+26/12/06 08:22:50 INFO SparkContext: Created broadcast 29 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:50 INFO DAGScheduler: Submitting 1 missing tasks from ShuffleMapStage 31 (MapPartitionsRDD[73] at parquet at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Adding task set 31.0 with 1 tasks resource profile 0
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_18_piece0 on 172.23.0.5:44171 in memory (size: 23.5 KiB, free: 434.4 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_18_piece0 on master:43413 in memory (size: 23.5 KiB, free: 434.1 MiB)
+26/12/06 08:22:50 INFO TaskSetManager: Starting task 0.0 in stage 31.0 (TID 19) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7608 bytes) 
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_21_piece0 on master:43413 in memory (size: 24.6 KiB, free: 434.1 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_21_piece0 on 172.23.0.4:39715 in memory (size: 24.6 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Added broadcast_29_piece0 in memory on 172.23.0.4:39715 (size: 24.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_28_piece0 on master:43413 in memory (size: 23.9 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_28_piece0 on 172.23.0.4:39715 in memory (size: 23.9 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_24_piece0 on master:43413 in memory (size: 22.1 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_24_piece0 on 172.23.0.4:39715 in memory (size: 22.1 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_20_piece0 on master:43413 in memory (size: 23.0 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_20_piece0 on 172.23.0.4:39715 in memory (size: 23.0 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_27_piece0 on master:43413 in memory (size: 22.0 KiB, free: 434.2 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_27_piece0 on 172.23.0.4:39715 in memory (size: 22.0 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_22_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_22_piece0 on 172.23.0.4:39715 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_23_piece0 on master:43413 in memory (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_23_piece0 on 172.23.0.4:39715 in memory (size: 18.1 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO TaskSetManager: Finished task 0.0 in stage 31.0 (TID 19) in 183 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:50 INFO DAGScheduler: ShuffleMapStage 31 (parquet at <unknown>:0) finished in 0.268 s
+26/12/06 08:22:50 INFO TaskSchedulerImpl: Removed TaskSet 31.0, whose tasks have all completed, from pool 
+26/12/06 08:22:50 INFO DAGScheduler: looking for newly runnable stages
+26/12/06 08:22:50 INFO DAGScheduler: running: Set()
+26/12/06 08:22:50 INFO DAGScheduler: waiting: Set()
+26/12/06 08:22:50 INFO DAGScheduler: failed: Set()
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_19_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_19_piece0 on 172.23.0.4:39715 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO ShufflePartitionsUtil: For shuffle(9), advisory target size: 67108864, actual target size 1048576, minimum partition size: 1048576
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_16_piece0 on master:43413 in memory (size: 34.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_16_piece0 on 172.23.0.5:44171 in memory (size: 34.2 KiB, free: 434.4 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_25_piece0 on master:43413 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO BlockManagerInfo: Removed broadcast_25_piece0 on 172.23.0.4:39715 in memory (size: 5.9 KiB, free: 434.3 MiB)
+26/12/06 08:22:50 INFO ParquetUtils: Using default output committer for Parquet: org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/06 08:22:50 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/06 08:22:50 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/06 08:22:50 INFO SQLHadoopMapReduceCommitProtocol: Using user defined output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/06 08:22:50 INFO FileOutputCommitter: File Output Committer Algorithm version is 1
+26/12/06 08:22:50 INFO FileOutputCommitter: FileOutputCommitter skip cleanup _temporary folders under output directory:false, ignore cleanup failures: false
+26/12/06 08:22:50 INFO SQLHadoopMapReduceCommitProtocol: Using output committer class org.apache.parquet.hadoop.ParquetOutputCommitter
+26/12/06 08:22:51 INFO CodeGenerator: Code generated in 16.427803 ms
+26/12/06 08:22:51 INFO SparkContext: Starting job: parquet at <unknown>:0
+26/12/06 08:22:51 INFO DAGScheduler: Got job 20 (parquet at <unknown>:0) with 1 output partitions
+26/12/06 08:22:51 INFO DAGScheduler: Final stage: ResultStage 34 (parquet at <unknown>:0)
+26/12/06 08:22:51 INFO DAGScheduler: Parents of final stage: List(ShuffleMapStage 33)
+26/12/06 08:22:51 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:51 INFO DAGScheduler: Submitting ResultStage 34 (MapPartitionsRDD[76] at parquet at <unknown>:0), which has no missing parents
+26/12/06 08:22:51 INFO MemoryStore: Block broadcast_30 stored as values in memory (estimated size 249.2 KiB, free 433.9 MiB)
+26/12/06 08:22:51 INFO MemoryStore: Block broadcast_30_piece0 stored as bytes in memory (estimated size 93.2 KiB, free 433.8 MiB)
+26/12/06 08:22:51 INFO BlockManagerInfo: Added broadcast_30_piece0 in memory on master:43413 (size: 93.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:51 INFO SparkContext: Created broadcast 30 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:51 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 34 (MapPartitionsRDD[76] at parquet at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:51 INFO TaskSchedulerImpl: Adding task set 34.0 with 1 tasks resource profile 0
+26/12/06 08:22:51 INFO TaskSetManager: Starting task 0.0 in stage 34.0 (TID 20) (172.23.0.4, executor 1, partition 0, NODE_LOCAL, 7619 bytes) 
+26/12/06 08:22:51 INFO BlockManagerInfo: Added broadcast_30_piece0 in memory on 172.23.0.4:39715 (size: 93.2 KiB, free: 434.3 MiB)
+26/12/06 08:22:51 INFO MapOutputTrackerMasterEndpoint: Asked to send map output locations for shuffle 9 to 172.23.0.4:48718
+26/12/06 08:22:51 INFO TaskSetManager: Finished task 0.0 in stage 34.0 (TID 20) in 843 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:51 INFO TaskSchedulerImpl: Removed TaskSet 34.0, whose tasks have all completed, from pool 
+26/12/06 08:22:51 INFO DAGScheduler: ResultStage 34 (parquet at <unknown>:0) finished in 0.882 s
+26/12/06 08:22:51 INFO DAGScheduler: Job 20 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:51 INFO TaskSchedulerImpl: Killing all running tasks in stage 34: Stage finished
+26/12/06 08:22:51 INFO DAGScheduler: Job 20 finished: parquet at <unknown>:0, took 0.887393 s
+26/12/06 08:22:51 INFO FileFormatWriter: Start to commit write Job 2afe69b6-53aa-4f33-b9ab-554727288b00.
+26/12/06 08:22:51 INFO FileFormatWriter: Write Job 2afe69b6-53aa-4f33-b9ab-554727288b00 committed. Elapsed time: 46 ms.
+26/12/06 08:22:51 INFO FileFormatWriter: Finished processing stats for write job 2afe69b6-53aa-4f33-b9ab-554727288b00.
+Сохранено в: /opt/spark/work-dir/output/product_rating_stats.parquet
+=== Чтение сохранённого Parquet ===
+26/12/06 08:22:52 INFO InMemoryFileIndex: It took 3 ms to list leaf files for 1 paths.
+26/12/06 08:22:52 INFO SparkContext: Starting job: parquet at <unknown>:0
+26/12/06 08:22:52 INFO DAGScheduler: Got job 21 (parquet at <unknown>:0) with 1 output partitions
+26/12/06 08:22:52 INFO DAGScheduler: Final stage: ResultStage 35 (parquet at <unknown>:0)
+26/12/06 08:22:52 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:52 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:52 INFO DAGScheduler: Submitting ResultStage 35 (MapPartitionsRDD[78] at parquet at <unknown>:0), which has no missing parents
+26/12/06 08:22:52 INFO MemoryStore: Block broadcast_31 stored as values in memory (estimated size 103.3 KiB, free 433.7 MiB)
+26/12/06 08:22:52 INFO MemoryStore: Block broadcast_31_piece0 stored as bytes in memory (estimated size 37.2 KiB, free 433.6 MiB)
+26/12/06 08:22:52 INFO BlockManagerInfo: Added broadcast_31_piece0 in memory on master:43413 (size: 37.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:52 INFO SparkContext: Created broadcast 31 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:52 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 35 (MapPartitionsRDD[78] at parquet at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:52 INFO TaskSchedulerImpl: Adding task set 35.0 with 1 tasks resource profile 0
+26/12/06 08:22:52 INFO TaskSetManager: Starting task 0.0 in stage 35.0 (TID 21) (172.23.0.4, executor 1, partition 0, PROCESS_LOCAL, 7842 bytes) 
+26/12/06 08:22:52 INFO BlockManagerInfo: Added broadcast_31_piece0 in memory on 172.23.0.4:39715 (size: 37.2 KiB, free: 434.2 MiB)
+26/12/06 08:22:52 INFO TaskSetManager: Finished task 0.0 in stage 35.0 (TID 21) in 119 ms on 172.23.0.4 (executor 1) (1/1)
+26/12/06 08:22:52 INFO TaskSchedulerImpl: Removed TaskSet 35.0, whose tasks have all completed, from pool 
+26/12/06 08:22:52 INFO DAGScheduler: ResultStage 35 (parquet at <unknown>:0) finished in 0.134 s
+26/12/06 08:22:52 INFO DAGScheduler: Job 21 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:52 INFO TaskSchedulerImpl: Killing all running tasks in stage 35: Stage finished
+26/12/06 08:22:52 INFO DAGScheduler: Job 21 finished: parquet at <unknown>:0, took 0.142884 s
+26/12/06 08:22:52 INFO FileSourceStrategy: Pushed Filters: 
+26/12/06 08:22:52 INFO FileSourceStrategy: Post-Scan Filters: 
+26/12/06 08:22:52 INFO CodeGenerator: Code generated in 18.746688 ms
+26/12/06 08:22:52 INFO MemoryStore: Block broadcast_32 stored as values in memory (estimated size 201.1 KiB, free 433.4 MiB)
+26/12/06 08:22:52 INFO MemoryStore: Block broadcast_32_piece0 stored as bytes in memory (estimated size 35.0 KiB, free 433.4 MiB)
+26/12/06 08:22:52 INFO BlockManagerInfo: Added broadcast_32_piece0 in memory on master:43413 (size: 35.0 KiB, free: 434.2 MiB)
+26/12/06 08:22:52 INFO SparkContext: Created broadcast 32 from showString at <unknown>:0
+26/12/06 08:22:52 INFO FileSourceScanExec: Planning scan with bin packing, max size: 4194304 bytes, open cost is considered as scanning 4194304 bytes.
+26/12/06 08:22:52 INFO SparkContext: Starting job: showString at <unknown>:0
+26/12/06 08:22:52 INFO DAGScheduler: Got job 22 (showString at <unknown>:0) with 1 output partitions
+26/12/06 08:22:52 INFO DAGScheduler: Final stage: ResultStage 36 (showString at <unknown>:0)
+26/12/06 08:22:52 INFO DAGScheduler: Parents of final stage: List()
+26/12/06 08:22:52 INFO DAGScheduler: Missing parents: List()
+26/12/06 08:22:52 INFO DAGScheduler: Submitting ResultStage 36 (MapPartitionsRDD[82] at showString at <unknown>:0), which has no missing parents
+26/12/06 08:22:52 INFO MemoryStore: Block broadcast_33 stored as values in memory (estimated size 15.6 KiB, free 433.4 MiB)
+26/12/06 08:22:52 INFO MemoryStore: Block broadcast_33_piece0 stored as bytes in memory (estimated size 6.6 KiB, free 433.4 MiB)
+26/12/06 08:22:52 INFO BlockManagerInfo: Added broadcast_33_piece0 in memory on master:43413 (size: 6.6 KiB, free: 434.2 MiB)
+26/12/06 08:22:52 INFO SparkContext: Created broadcast 33 from broadcast at DAGScheduler.scala:1585
+26/12/06 08:22:52 INFO DAGScheduler: Submitting 1 missing tasks from ResultStage 36 (MapPartitionsRDD[82] at showString at <unknown>:0) (first 15 tasks are for partitions Vector(0))
+26/12/06 08:22:52 INFO TaskSchedulerImpl: Adding task set 36.0 with 1 tasks resource profile 0
+26/12/06 08:22:52 INFO TaskSetManager: Starting task 0.0 in stage 36.0 (TID 22) (172.23.0.5, executor 0, partition 0, PROCESS_LOCAL, 8312 bytes) 
+26/12/06 08:22:52 INFO BlockManagerInfo: Added broadcast_33_piece0 in memory on 172.23.0.5:44171 (size: 6.6 KiB, free: 434.4 MiB)
+26/12/06 08:22:52 INFO BlockManagerInfo: Added broadcast_32_piece0 in memory on 172.23.0.5:44171 (size: 35.0 KiB, free: 434.4 MiB)
+26/12/06 08:22:53 INFO TaskSetManager: Finished task 0.0 in stage 36.0 (TID 22) in 637 ms on 172.23.0.5 (executor 0) (1/1)
+26/12/06 08:22:53 INFO TaskSchedulerImpl: Removed TaskSet 36.0, whose tasks have all completed, from pool 
+26/12/06 08:22:53 INFO DAGScheduler: ResultStage 36 (showString at <unknown>:0) finished in 0.654 s
+26/12/06 08:22:53 INFO DAGScheduler: Job 22 is finished. Cancelling potential speculative or zombie tasks for this job
+26/12/06 08:22:53 INFO TaskSchedulerImpl: Killing all running tasks in stage 36: Stage finished
+26/12/06 08:22:53 INFO DAGScheduler: Job 22 finished: showString at <unknown>:0, took 0.657378 s
++-----------------------+------------------+------------+
+|Product Name           |Avg_Rating        |Review_Count|
++-----------------------+------------------+------------+
+|Samsung Galaxy A54     |3.088888888888889 |90          |
+|Samsung Refrigerator   |3.077777777777778 |90          |
+|Samsung Crystal UHD TV |3.0121951219512195|82          |
+|Samsung Galaxy S22     |2.9873417721518987|79          |
+|Samsung Washing Machine|2.9770114942528734|87          |
+|Samsung Galaxy Watch6  |2.9529411764705884|85          |
+|Samsung Galaxy Buds2   |2.9402985074626864|67          |
+|Samsung Soundbar       |2.922222222222222 |90          |
+|Samsung Galaxy S23     |2.8823529411764706|85          |
+|Samsung Air Conditioner|2.8615384615384616|65          |
+|Samsung QLED TV        |2.825             |80          |
+|Samsung Galaxy Z Fold5 |2.79              |100         |
++-----------------------+------------------+------------+
+
+26/12/06 08:22:53 INFO SparkContext: SparkContext is stopping with exitCode 0.
+26/12/06 08:22:53 INFO SparkUI: Stopped Spark web UI at http://master:4040
+26/12/06 08:22:53 INFO StandaloneSchedulerBackend: Shutting down all executors
+26/12/06 08:22:53 INFO StandaloneSchedulerBackend$StandaloneDriverEndpoint: Asking each executor to shut down
+26/12/06 08:22:53 INFO MapOutputTrackerMasterEndpoint: MapOutputTrackerMasterEndpoint stopped!
+26/12/06 08:22:53 INFO MemoryStore: MemoryStore cleared
+26/12/06 08:22:53 INFO BlockManager: BlockManager stopped
+26/12/06 08:22:53 INFO BlockManagerMaster: BlockManagerMaster stopped
+26/12/06 08:22:53 INFO OutputCommitCoordinator$OutputCommitCoordinatorEndpoint: OutputCommitCoordinator stopped!
+26/12/06 08:22:53 INFO SparkContext: Successfully stopped SparkContext
+26/12/06 08:22:53 INFO ShutdownHookManager: Shutdown hook called
+26/12/06 08:22:53 INFO ShutdownHookManager: Deleting directory /tmp/spark-104025e1-b218-456e-b248-d79231f6304a
+26/12/06 08:22:53 INFO ShutdownHookManager: Deleting directory /tmp/spark-0eb67848-43f1-42e0-bca1-b1f85581f393/pyspark-55e8c1e8-1e0f-4ef0-b777-d161a77a3927
+26/12/06 08:22:53 INFO ShutdownHookManager: Deleting directory /tmp/spark-0eb67848-43f1-42e0-bca1-b1f85581f393

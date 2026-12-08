@@ -1,0 +1,15 @@
+[tool.poetry]
+name = "practice 4"
+version = "0.1.0"
+description = ""
+authors = ["DaOneme <hellofkmail@gmail.com>"]
+readme = "README.md"
+
+[tool.poetry.dependencies]
+python = "^3.15"
+pyspark = "^4.3.0"
+
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"

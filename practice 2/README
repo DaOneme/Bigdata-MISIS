@@ -1,0 +1,5 @@
+при остановке датанод, неймноду нужно принудительно перезапускать с помощью
+docker compose restart namenode
+
+# Выполните один запрос напрямую и выйдите
+docker exec hive-server beeline -u jdbc:hive2://localhost:10000/default -n hive -e "select count(*) from students;"
